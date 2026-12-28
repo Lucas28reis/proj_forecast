@@ -1,2 +1,2 @@
 # proj_forecast
-It's a project that use severals forecast model to choice who is the best model!
+Automated time-series forecasting pipeline that benchmarks multiple models to select the best performer, packaged with Poetry and unit tests.
